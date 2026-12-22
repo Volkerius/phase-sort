@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#150b36">
+<title>Phase Sort · Color Path Puzzle</title>
+<meta name="description" content="Turn switches, change colors and guide jellies home in 300 untimed puzzles. Download Phase Sort on iOS and Android.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 65% 20%,#401578,transparent 60%),#110a29;color:#fff;font:17px/1.55 system-ui,sans-serif;min-height:100vh;display:grid;place-items:center}
+main{width:min(92vw,840px);padding:26px 0 38px;text-align:center}
+header,footer,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}header{justify-content:space-between;margin:0 0 20px;font-weight:700}
+img{display:block;width:100%;height:auto;border-radius:28px;box-shadow:0 16px 50px #0c041c80}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:28px 0 12px;letter-spacing:-.04em}
+p{max-width:580px;margin:0 auto;color:#e2dcff}nav{margin:26px auto 38px}a{color:inherit;text-underline-offset:4px}nav a{flex:1 1 185px;max-width:300px;text-decoration:none;padding:15px 20px;background:#84f7ff;border-radius:18px;color:#171039;font-weight:800;box-shadow:0 5px #2595cc}nav a+a{background:#ffe08d;box-shadow:0 5px #ed8344}nav a:hover{transform:translateY(-2px)}footer{font-size:14px;color:#ccc4ea}button{cursor:pointer;border:1px solid #ffffff40;border-radius:30px;padding:8px 18px;font:inherit;font-size:15px;color:white;background:#ffffff15}
+</style>
+<main>
+<header><span>Phase Sort</span><button type="button" onclick="language(document.documentElement.lang!=='tr')" data-tr="English">Türkçe</button></header>
+<img src="phase-sort-feature.png" width="1024" height="500" alt="Phase Sort">
+<h1 data-tr="Her jöleyi yuvasına ulaştır">Guide every jelly home</h1>
+<p data-tr="Makasları çevir, renk kapılarından geç ve jöleleri doğru yuvalara ulaştır. 10 dünyada 300 bulmacayı süre baskısı olmadan çöz.">Flip switches and route jellies through color gates to reach matching sockets. Take your time with 300 puzzles across 10 worlds.</p>
+<nav><a href="https://apps.apple.com/app/id6843637712" data-tr="App Store’dan indir">Get it on the App Store</a><a href="https://play.google.com/store/apps/details?id=com.oguzhanaygun.phasesort" data-tr="Google Play’den indir">Get it on Google Play</a></nav>
+<footer><span>© Oğuzhan Aygün</span><a href="privacy.html" data-tr="Gizlilik politikası">Privacy policy</a><a href="mailto:oguzhanaygunpr@gmail.com" data-tr="Oyun desteği">Game support</a></footer>
+</main>
+<script>
+function language(tr){
+ document.documentElement.lang=tr?'tr':'en';
+ document.querySelectorAll('[data-tr]').forEach(e=>{e.dataset.en ||= e.textContent;e.textContent=tr?e.dataset.tr:e.dataset.en});
+ document.title=tr?'Phase Sort · Renk Bulmacası':'Phase Sort · Color Path Puzzle';
+}
+language(navigator.language.startsWith('tr'));
+</script>
+</html>
